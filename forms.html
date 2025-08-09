@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Form of register</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+  form {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+  }
+  label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+  }
+  input[type="text"],
+  input[type="email"] {
+    width: 100%;
+    padding: 10px 15px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+  .radio-group {
+    margin-top: 20px;
+  }
+  .radio-group span {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .radio-buttons {
+    display: flex;
+    gap: 15px;
+  }
+  /* Hide radio buttons */
+  input[type="radio"] {
+    display: none;
+  }
+  /* Custom radio buttons styled as buttons */
+  label.radio-btn {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-weight: 600;
+    text-align: center;
+    flex: 1;
+  }
+  /* When a radio is selected */
+  input[type="radio"]:checked + label.radio-btn {
+    background-color: #fff;
+    color: #2575fc;
+    box-shadow: 0 0 12px 4px #fff;
+    font-weight: 700;
+  }
+  /* Submit button */
+  button[type="submit"] {
+    margin-top: 30px;
+    width: 100%;
+    padding: 14px;
+    background: #2575fc;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  button[type="submit"]:hover {
+    background: #6a11cb;
+  }
+</style>
+</head>
+<body>
+  <form>
+    <h2>Student Registration</h2>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+    <label for="dept">Department</label>
+    <input type="text" id="dept" name="dept" placeholder="Enter your department" required />
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+
+    <div class="radio-group">
+      <span>Transport Mode</span>
+      <div class="radio-buttons">
+        <input type="radio" id="bus" name="transport" value="bus" required />
+        <label for="bus" class="radio-btn">Bus</label>
+
+        <input type="radio" id="bike" name="transport" value="bike" />
+        <label for="bike" class="radio-btn">Bike</label>
+      </div>
+    </div>
+
+    <div class="radio-group">
+      <span>Hosteller</span>
+      <div class="radio-buttons">
+        <input type="radio" id="hosteller-yes" name="hosteller" value="yes" required />
+        <label for="hosteller-yes" class="radio-btn">Yes</label>
+
+        <input type="radio" id="hosteller-no" name="hosteller" value="no" />
+        <label for="hosteller-no" class="radio-btn">No</label>
+      </div>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
